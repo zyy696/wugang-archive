@@ -1,0 +1,20 @@
+class=WuGangArchive.StoryEngine
+test=catalog_has_required_content
+result=Success
+test=initial_state_starts_at_rainy_library
+result=Success
+test=branch_choice_sets_clue_and_flag
+result=Success
+test=missing_clue_blocks_tower_key_exception
+result=Success
+test=old_photo_unlocks_tower_key_boundary
+result=Success
+test=true_ending_requires_evidence_chain
+result=Success
+test=fog_ending_when_evidence_is_incomplete
+result=Success
+test=invalid_choice_is_ignored
+result=Success
+test=invalid_json_falls_back_to_null_exception
+result=Success
+Tests run: 9, Failure: 0, Error: 0, Pass: 9, Ignore: 0
